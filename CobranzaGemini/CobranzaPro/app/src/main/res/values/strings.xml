@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CobranzaPro</string>
+    <string name="login_title">Iniciar sesión</string>
+    <string name="add_client">Agregar cliente</string>
+    <string name="delete_client">Eliminar cliente</string>
+    <string name="add_payment">Registrar pago</string>
+    <string name="sync_pending">Pendiente de sincronizar</string>
+    <string name="offline_mode">Modo sin internet</string>
+    <string name="no_clients">Sin clientes registrados</string>
+    <string name="no_payments">Sin pagos registrados</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm_delete">¿Eliminar este cliente?</string>
+    <string name="delete_warning">Esta acción no se puede deshacer.</string>
+</resources>

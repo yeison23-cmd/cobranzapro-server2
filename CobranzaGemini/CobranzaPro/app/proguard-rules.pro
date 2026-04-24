@@ -1,0 +1,6 @@
+-keep class com.cobranzapro.data.** { *; }
+-keep class com.cobranzapro.util.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**
